@@ -1,0 +1,37 @@
+Wed Dec  9 16:39:09 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 580.82.07              Driver Version: 580.82.07      CUDA Version: 13.0     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  Tesla T4                       Off |   00000000:00:04.0 Off |                    0 |
+| N/A   33C    P8              9W /   70W |       0MiB /  15360MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+nvcc: NVIDIA (R) Cuda compiler driver
+Copyright (c) 2005-2025 NVIDIA Corporation
+Built on Wed_Aug_20_01:58:59_PM_PDT_2025
+Cuda compilation tools, release 13.0, V13.0.88
+Build cuda_13.0.r13.0/compiler.36424714_0
+
+=== BENCHMARK OUTPUT ===
+05_mosaic_2048.png (2048x2048) | CPU: 117.719ms | Naive GPU: 0.483456ms | Shared GPU: 0.673792ms | Speedup: 174.712x | MAE: 0.000324249
+06_mosaic_4096.png (4096x4096) | CPU: 480.073ms | Naive GPU: 1.87475ms | Shared GPU: 2.62758ms | Speedup: 182.705x | MAE: 0.000324249
+
+=== BENCHMARK OUTPUT ===
+01_mandrill_512.png (512x512) | CPU: 7.17389ms | Naive GPU: 0.058336ms | Shared GPU: 0.066016ms | Speedup: 108.669x | MAE: 0.000213623
+02_airplane_512.png (512x512) | CPU: 7.4898ms | Naive GPU: 0.033888ms | Shared GPU: 0.04096ms | Speedup: 182.857x | MAE: 0.000476837
+03_peppers_512.png (512x512) | CPU: 7.34366ms | Naive GPU: 0.032288ms | Shared GPU: 0.04032ms | Speedup: 182.134x | MAE: 0.000286102
+04_aerial_1024.png (1024x1024) | CPU: 28.8687ms | Naive GPU: 0.09456ms | Shared GPU: 0.137152ms | Speedup: 210.487x | MAE: 0.000324249
+05_mosaic_2048.png (2048x2048) | CPU: 116.474ms | Naive GPU: 0.4096ms | Shared GPU: 0.571392ms | Speedup: 203.843x | MAE: 0.000324249
+06_mosaic_4096.png (4096x4096) | CPU: 872.893ms | Naive GPU: 2.72384ms | Shared GPU: 3.71584ms | Speedup: 234.911x | MAE: 0.000324249
